@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, ExternalLink } from 'lucide-react';
 
 const CASE_STUDIES = {
   1: {
@@ -9,6 +9,7 @@ const CASE_STUDIES = {
     title: 'Delizoo',
     subtitle: 'Building a hyperlocal food delivery marketplace where every side of the ecosystem works.',
     image: '/project-delizoo.jpg.png',
+    liveUrl: 'https://delizoo.in/',
     meta: [
       { label: 'Role', value: 'Co-Founder · Product & Operations (Ofzen)' },
       { label: 'Timeline', value: 'Jun 2026 – Present' },
@@ -44,6 +45,7 @@ const CASE_STUDIES = {
     title: 'InterviewPilot',
     subtitle: 'Building an AI interviewer that understands the candidate, role, and company.',
     image: '/project-interviewpilot.jpg.png',
+    liveUrl: 'https://interview-pilot-gold.vercel.app/',
     meta: [
       { label: 'Role', value: 'Product Lead' },
       { label: 'Timeline', value: '2026' },
@@ -79,6 +81,7 @@ const CASE_STUDIES = {
     title: 'CodeTracker',
     subtitle: 'Turning fragmented coding activity into a university-wide product.',
     image: '/project-codetracker.jpg.png',
+    liveUrl: 'https://codetracker.ofzen.in/',
     meta: [
       { label: 'Role', value: 'Product Design & Strategy' },
       { label: 'Timeline', value: '2025' },
@@ -114,6 +117,7 @@ const CASE_STUDIES = {
     title: 'CareerOS',
     subtitle: 'Turning a fragmented career journey into one connected product.',
     image: '/project-careeros.jpg.png',
+    liveUrl: 'http://career-os-tracker.vercel.app/',
     meta: [
       { label: 'Role', value: '0→1 Product Manager' },
       { label: 'Timeline', value: '2026' },
@@ -180,9 +184,22 @@ export default function CaseStudyModal({ projectId = 1, onClose }) {
 
         {/* Header Title & Subtitle */}
         <header className="mb-10 sm:mb-12">
-          <h1 className="text-[32px] sm:text-[46px] md:text-[54px] font-bold tracking-[-0.03em] text-[#111111] leading-[1.08]">
-            {study.title}
-          </h1>
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <h1 className="text-[32px] sm:text-[46px] md:text-[54px] font-bold tracking-[-0.03em] text-[#111111] leading-[1.08]">
+              {study.title}
+            </h1>
+            {study.liveUrl && (
+              <a
+                href={study.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 self-start sm:self-auto px-4 py-2 rounded-[2px] border border-[#8427DE] bg-[#8427DE] hover:bg-[#701fc2] text-white text-[13px] sm:text-[14px] font-medium transition-all shadow-xs"
+              >
+                <span>Live Project</span>
+                <ExternalLink size={15} />
+              </a>
+            )}
+          </div>
           <p className="mt-4 sm:mt-6 text-[16px] sm:text-[18px] md:text-[20px] text-neutral-600 leading-[1.5] max-w-3xl">
             {study.subtitle}
           </p>
@@ -231,7 +248,7 @@ export default function CaseStudyModal({ projectId = 1, onClose }) {
         </div>
 
         {/* Footer Back Action */}
-        <div className="mt-16 sm:mt-20 pt-8 border-t border-neutral-200 flex justify-between items-center">
+        <div className="mt-16 sm:mt-20 pt-8 border-t border-neutral-200 flex flex-wrap gap-4 justify-between items-center">
           <button
             onClick={onClose}
             type="button"
@@ -240,6 +257,18 @@ export default function CaseStudyModal({ projectId = 1, onClose }) {
             <ArrowLeft size={16} className="transition-transform group-hover:-translate-x-1" />
             <span>Return to Portfolio</span>
           </button>
+
+          {study.liveUrl && (
+            <a
+              href={study.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[2px] border border-[#8427DE] hover:bg-[#8427DE] hover:text-white bg-white text-[#8427DE] text-[13px] sm:text-[14px] font-medium transition-all cursor-pointer shadow-xs"
+            >
+              <span>Visit Live Website</span>
+              <ExternalLink size={15} />
+            </a>
+          )}
         </div>
 
       </div>
