@@ -1,7 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { DAVID_SUMMER_PHOTO } from './aboutAssets';
-import { PHOTO_2, PHOTO_3 } from './additionalPhotos';
 
 const PHOTOS = [
   {
@@ -65,7 +63,6 @@ export default function AboutHeroSection() {
 
   const isFitted = stage === 3 || stage === 4;
   const isGrabbing = stage === 2 || stage === 3;
-  const isSelected = stage !== 0;
 
   return (
     <section className="relative w-full min-h-0 sm:min-h-[85vh] pt-6 pb-12 sm:py-16 px-4 sm:px-8 flex items-center justify-center select-none z-10 overflow-hidden">

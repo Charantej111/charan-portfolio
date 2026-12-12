@@ -42,14 +42,14 @@ export default function AboutSection({ onReadStory }) {
 
         {/* Heading */}
         <h3 className="text-[20px] sm:text-[26px] md:text-[28px] font-semibold text-[#111111] leading-[1.25] tracking-[-0.03em] mb-3 sm:mb-5">
-          Background & Product Thinking
+          I like turning ideas into real products.
         </h3>
 
         {/* High-Craft Progressive Character-by-Character Smooth Reveal Typography */}
         <SmoothRevealText
-          content="I'm Charan, an AI & Machine Learning graduate who moved from engineering and UX into product management. Over the past 1½+ years across marketplaces, AI tools, and EdTech, I've honed my craft by shipping end-to-end products with measurable outcomes."
-          accentOneText="AI & Machine Learning"
-          accentTwoText="engineering and UX into product management"
+          content={"I'm Charan, an AI & Machine Learning graduate who moved from technology and UX into product.\nI've worked across marketplaces, AI tools, and EdTech products, learning product by building, testing, and shipping real things."}
+          accentOneText="technology and UX into product"
+          accentTwoText="building, testing, and shipping"
           accentColor="#039754"
           textColor="#111111"
           dimColor="rgba(0, 0, 0, 0.42)"

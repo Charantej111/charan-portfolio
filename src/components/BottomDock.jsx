@@ -10,7 +10,7 @@ export default function BottomDock({ currentView = 'home', onNavigate }) {
   const navItems = [
     { id: 'home', label: 'Home', icon: Home, isAction: false },
     { id: 'about', label: 'About', icon: User, isAction: false },
-    { id: 'projects', label: 'Projects', icon: List, isAction: false },
+    { id: 'projects', label: 'Work', icon: List, isAction: false },
     { id: 'resume', label: 'Download resume', icon: FileDown, isAction: true },
   ];
 

@@ -104,7 +104,7 @@ export default function App() {
             <CareerCheckpointsSection />
             <SkillsSection />
             <TestimonialsSection />
-            <Footer />
+            <Footer onNavigate={handleNavigate} />
           </div>
         ) : currentView === 'projects' ? (
           /* =================== ALL PROJECTS VIEW (Shows All 4 Projects) =================== */
@@ -116,7 +116,7 @@ export default function App() {
               title="Products I've built and helped shape"
               tag="Selected work"
             />
-            <Footer />
+            <Footer onNavigate={handleNavigate} />
           </div>
         ) : (
           /* =================== HOME PAGE VIEW =================== */
@@ -160,7 +160,7 @@ export default function App() {
 
             {/* 7. Contact / Footer */}
             <div id="contact" className="w-full">
-              <Footer />
+              <Footer onNavigate={handleNavigate} />
             </div>
           </div>
         )}

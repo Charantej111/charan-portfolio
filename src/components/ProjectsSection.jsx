@@ -2,22 +2,29 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { ExternalLink } from 'lucide-react';
 import AnimatedRibbons from './AnimatedRibbons';
-import { PROJECT_1_IMG, PROJECT_2_IMG, PROJECT_3_IMG } from './projectImages';
 import { useGlobalLoading } from './LoadingContext';
-
-// Project 4 Asset from Framer site
-const PROJECT_4_IMG = "https://framerusercontent.com/images/DED09lWyYXoUEEUQjpK6dgT1Pl0.png?width=2312&height=1532";
 
 const ALL_PROJECTS = [
   {
     id: 1,
-    tag: "Marketplace · Consumer · Operations",
+    tag: "Marketplace · Consumer · Product Operations",
     year: "2026",
     title: "Delizoo",
-    description: "Building a hyperlocal food delivery marketplace where every side of the ecosystem works.",
+    description: "A hyperlocal food delivery marketplace built around fairer economics for customers and restaurant partners.",
     image: "/project-delizoo.jpg.png",
     imageAlt: "Delizoo Marketplace",
     liveUrl: "https://delizoo.in/",
+    linkText: "View project →",
+  },
+  {
+    id: 2,
+    tag: "AI Product · Voice UX · Adaptive Systems",
+    year: "2026",
+    title: "InterviewPilot",
+    description: "An AI interview platform that creates personalized interview experiences around the candidate, role, and company.",
+    image: "/project-interviewpilot.jpg.png",
+    imageAlt: "InterviewPilot AI Platform",
+    liveUrl: "https://interview-pilot-gold.vercel.app/",
     linkText: "View project →",
   },
   {
@@ -40,17 +47,6 @@ const ALL_PROJECTS = [
     image: "/project-careeros.jpg.png",
     imageAlt: "CareerOS Career System",
     liveUrl: "http://career-os-tracker.vercel.app/",
-    linkText: "View project →",
-  },
-  {
-    id: 2,
-    tag: "AI Product · Voice UX · Adaptive Systems",
-    year: "2026",
-    title: "InterviewPilot",
-    description: "An AI interview platform that creates personalized interview experiences around the candidate, role, and company.",
-    image: "/project-interviewpilot.jpg.png",
-    imageAlt: "InterviewPilot AI Platform",
-    liveUrl: "https://interview-pilot-gold.vercel.app/",
     linkText: "View project →",
   },
 ];

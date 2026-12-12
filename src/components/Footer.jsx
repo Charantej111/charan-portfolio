@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Copy, Check } from 'lucide-react';
 
-export default function Footer() {
+export default function Footer({ onNavigate }) {
   const [copied, setCopied] = useState(false);
   const emailAddress = 'career.charantej@gmail.com';
 
@@ -113,7 +113,7 @@ export default function Footer() {
             <div className="absolute -bottom-[3px] -right-[3px] w-[5px] h-[5px] bg-neutral-900 border-[1.2px] border-neutral-600 pointer-events-none" />
 
             <span className="text-[13px] font-mono font-medium text-neutral-200 tracking-tight">
-              Let's talk_
+              Let's talk
             </span>
           </div>
         </motion.div>
@@ -267,8 +267,20 @@ export default function Footer() {
           </div>
 
           <div className="flex flex-wrap items-center gap-6 sm:gap-8 text-[13px] sm:text-[14px] font-medium text-neutral-300">
-            <a href="#projects" className="hover:text-white transition-colors">Work</a>
-            <a href="#about-snippet" className="hover:text-white transition-colors">About</a>
+            <button
+              type="button"
+              onClick={() => onNavigate && onNavigate('projects')}
+              className="hover:text-white transition-colors bg-transparent border-none p-0 cursor-pointer text-inherit font-inherit"
+            >
+              Work
+            </button>
+            <button
+              type="button"
+              onClick={() => onNavigate && onNavigate('about')}
+              className="hover:text-white transition-colors bg-transparent border-none p-0 cursor-pointer text-inherit font-inherit"
+            >
+              About
+            </button>
             <a href="https://www.linkedin.com/in/charan-tej-neelam-bb0a9a302" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">LinkedIn</a>
             <a href="https://github.com/Charantej111" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">GitHub</a>
             <a href={`mailto:${emailAddress}`} className="hover:text-white transition-colors">Email</a>

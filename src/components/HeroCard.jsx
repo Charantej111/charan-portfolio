@@ -3,7 +3,6 @@ import { motion, useSpring } from 'framer-motion';
 import PenToolSticker from './PenToolSticker';
 import RocketSticker from './RocketSticker';
 import AvailableForWorkBadge from './AvailableForWorkBadge';
-import { DAVID_SUMMER_PHOTO } from './aboutAssets';
 
 /**
  * Authentic Framer Hero Canvas Interaction:
@@ -117,8 +116,8 @@ export default function HeroCard() {
           animate={{ opacity: isContentRevealed ? 1 : 0, y: isContentRevealed ? 0 : 3 }}
           transition={{ duration: 0.35 }}
         >
-          <span className="text-[10.5px] sm:text-[14px] font-mono font-medium text-[#008FF0] tracking-tight uppercase">
-            PRODUCT MANAGER
+          <span className="text-[10px] xs:text-[10.5px] sm:text-[13px] font-mono font-medium text-[#008FF0] tracking-tight">
+            Early PRODUCT MANAGER
           </span>
         </motion.div>
 
@@ -181,8 +180,8 @@ export default function HeroCard() {
           </motion.div>
 
           {/* Heading + Description: Below image on mobile, right column on desktop */}
-          <div className="w-full sm:w-[48%] flex flex-col justify-center gap-2.5 sm:gap-3 text-left px-1.5 sm:px-4 mt-2 sm:mt-0">
-            {/* Title 1 */}
+          <div className="w-full sm:w-[50%] flex flex-col justify-center gap-2.5 sm:gap-3.5 text-left px-1.5 sm:px-4 mt-1 sm:mt-0">
+            {/* Main Heading */}
             <motion.h1
               initial={{ opacity: 0, y: 10 }}
               animate={{
@@ -194,29 +193,12 @@ export default function HeroCard() {
                 delay: stage >= 2 ? 0.35 : 0,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="text-[#111111] font-semibold text-[20px] xs:text-[22px] sm:text-[28px] md:text-[32px] leading-[1.2] tracking-[-0.03em]"
+              className="text-[#111111] font-semibold text-[21px] xs:text-[23px] sm:text-[26px] md:text-[31px] leading-[1.18] tracking-[-0.03em]"
             >
-              Hey, I am Charan
+              I build products from ideas into real experiences.
             </motion.h1>
 
-            {/* Title 2 */}
-            <motion.h2
-              initial={{ opacity: 0, y: 10 }}
-              animate={{
-                opacity: stage >= 2 ? 1 : 0,
-                y: stage >= 2 ? 0 : 10,
-              }}
-              transition={{
-                duration: 0.8,
-                delay: stage >= 2 ? 0.48 : 0,
-                ease: [0.22, 1, 0.36, 1],
-              }}
-              className="text-[#111111] font-medium text-[14px] xs:text-[15px] sm:text-[18px] md:text-[20px] leading-[1.38] tracking-[-0.02em] text-neutral-800"
-            >
-              Early-stage PM bridging technical AI and user-first execution.
-            </motion.h2>
-
-            {/* Content */}
+            {/* Supporting text */}
             <motion.p
               initial={{ opacity: 0, y: 10 }}
               animate={{
@@ -225,12 +207,12 @@ export default function HeroCard() {
               }}
               transition={{
                 duration: 0.8,
-                delay: stage >= 2 ? 0.6 : 0,
+                delay: stage >= 2 ? 0.52 : 0,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="text-[#555555] text-[12px] xs:text-[12.5px] sm:text-[13px] md:text-[13.5px] leading-[1.6] sm:leading-[1.6] font-normal tracking-[-0.01em] mt-0.5"
+              className="text-[#555555] text-[12px] xs:text-[12.5px] sm:text-[13.5px] md:text-[14px] leading-[1.58] sm:leading-[1.62] font-normal tracking-[-0.01em]"
             >
-              Orchestrating multi-sided marketplaces, consumer apps, and AI workflows from 0 to 1 with a focus on real unit economics.
+              I work across product, UX, technology, business, and operations to understand problems, shape solutions, and help turn them into products people actually use.
             </motion.p>
           </div>
         </div>

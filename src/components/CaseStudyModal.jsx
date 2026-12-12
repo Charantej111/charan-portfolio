@@ -5,9 +5,9 @@ import { ArrowLeft, ExternalLink } from 'lucide-react';
 const CASE_STUDIES = {
   1: {
     id: 1,
-    tag: 'Marketplace · Consumer · Operations',
+    tag: 'Marketplace · Consumer · Product Operations · 0→1',
     title: 'Delizoo',
-    subtitle: 'Building a hyperlocal food delivery marketplace where every side of the ecosystem works.',
+    subtitle: 'Building a food delivery marketplace where every side of the marketplace has to work.',
     image: '/project-delizoo.jpg.png',
     liveUrl: 'https://delizoo.in/',
     meta: [

@@ -94,7 +94,10 @@ export default function TestimonialsSection() {
 
             {/* Author Attribution */}
             <div className="mt-6 pt-4 border-t border-neutral-100 flex flex-col">
-              <span className="text-[13px] sm:text-[14px] font-mono font-medium text-neutral-600">
+              <span className="text-[13px] sm:text-[14px] font-semibold text-[#111111]">
+                Charan Teja
+              </span>
+              <span className="text-[12px] sm:text-[13px] font-mono font-medium text-neutral-600">
                 {item.role}
               </span>
             </div>
